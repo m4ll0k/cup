@@ -1,0 +1,20 @@
+# build artifacts
+cup
+cup-debug
+cup-static
+*.o
+*.a
+
+# debug info
+*.dSYM/
+
+# editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# session scratch
+LEDGER.md
